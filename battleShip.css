@@ -1,0 +1,74 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: linear-gradient(to bottom, #1e3c72, #2a5298);
+  color: white;
+}
+
+h1 {
+  margin: 20px 0;
+}
+
+.game-container {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+}
+
+.board-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(10, 30px);
+  grid-template-rows: repeat(10, 30px);
+  gap: 2px;
+  margin: 10px 0;
+}
+
+.cell {
+  width: 30px;
+  height: 30px;
+  background: #3ca9e2;
+  border: 1px solid #003459;
+  cursor: pointer;
+}
+
+.cell.ship {
+  background: #444; /* Player’s ship */
+}
+
+.cell.hit {
+  background: red;
+}
+
+.cell.miss {
+  background: white;
+}
+
+.controls {
+  display: flex;
+  gap: 5px;
+  margin-top: 10px;
+}
+
+button {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+  background: #ffcc00;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #ff9900;
+}
+
+.status {
+  margin-top: 20px;
+}
+
